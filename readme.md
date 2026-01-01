@@ -1,0 +1,1 @@
+In this project, I build a testimonial slider using HTML, CSS and JavaScript. I use a timer to change the sliders automatically and also added a bountiful animation showing the slides.
